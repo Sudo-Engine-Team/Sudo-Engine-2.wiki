@@ -40,9 +40,18 @@ URL: `/login`
 Body:
 ```json
 {
-user:{
-"username":"user",
-"password":"password"
-},
+    "user":{
+        "username":"user",
+        "password":"password"
+    },
 }
 ```
+
+Return:
+```json
+{
+    "status": 200,
+    "token": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
+}
+```
+
