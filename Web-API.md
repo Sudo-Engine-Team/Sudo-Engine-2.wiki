@@ -27,6 +27,22 @@ Body:
 Return: 
 ```json
 {
-status:200
+"status":200
+}
+```
+
+## Login
+
+Method: `POST`
+
+URL: `/login`
+
+Body:
+```json
+{
+user:{
+"username":"user",
+"password":"password"
+},
 }
 ```
